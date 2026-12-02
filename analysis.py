@@ -89,7 +89,7 @@ print("\nAmount by Vendor:")
 print(df.groupby("vendor")["amount"].sum().sort_values(ascending=False))
 print(df.isna().sum())
 
-#Business question 1: Which department has the highest total amount spent?
+print("Business question 1: Which department has the highest total amount spent?")
 dep_totals = df.groupby("department")["amount"].sum().sort_values(ascending=False) 
 print("\nDepartment totals:")
 print(dep_totals)
@@ -108,9 +108,7 @@ plt.show()
 
 #The chart shows how much each department has spent, with IT having spent the most with 4.8 million dollars.
 
-#Business question 2: How many times has each vendor paid late? 
-
-
+print("Business question 2: How many times has each vendor paid late?")
 
 df['late_terms'] = df["payment_terms"].str.extract(r'(\d+)', expand=False).astype(int)
 
@@ -135,8 +133,9 @@ plt.show()
 #This shows that suncoast travel groups has the most late payments with 280.
 
 
-#Question 3:  Which month had the highest total amount spent?
+print("Business question 3: Which month had the highest total amount spent?")
 month_totals = df.groupby("month")["amount"].sum()
+print(month_totals)
 
 plt.figure(figsize=(10, 6))
 plt.bar(month_totals.index, month_totals.values, color ='#fbbf24')
@@ -151,3 +150,5 @@ plt.show()
 
 df.to_csv('data/cleaned_capstone_accounting.csv', index=False) 
 print("\nCapstone complete. Clean data saved to data/clean_data.csv")
+
+
