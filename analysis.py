@@ -1,7 +1,6 @@
 # """
-# ISM2411 Capstone — [Your Dataset] Analysis
-# Author: [Your Name]
-# Date:   [Submission Date]
+# ISM2411 Capstone — [Accounts Payable Ledger] Analysis
+# Author: [Micah Bussie]
 
 # Business Questions:
 #   1. which department has the highest total amount spent?
